@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hapt1980.github.io/gio-qua-tet/sitemap.xml
